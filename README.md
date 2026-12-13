@@ -113,7 +113,7 @@ vibe-vault/
 ├── package.json     # Project metadata, dependencies, and npm scripts
 ├── package-lock.json# Exact dependency lockfile for reproducible installs
 └── README.md        # Project documentation
-
+```
 9. System Requirements
 Hardware Requirements
 For Development: Dual-core or better processor, at least 4 GB RAM (8 GB+ recommended for smooth VS Code + browser + dev server usage), and ~500 MB free disk space for dependencies.

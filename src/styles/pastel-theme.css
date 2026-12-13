@@ -1,0 +1,160 @@
+:root {
+  --bg-cream: #FBF9F5;
+  --surface-white: #FFFFFF;
+  --sage-primary: #7C9A82;
+  --sage-dark: #5E7D64;
+  --sage-soft: #EBF1EC;
+  --blush-accent: #E8B4B8;
+  --blush-soft: #FDF2F3;
+  --border-sage: #DCE5DD;
+  --text-charcoal: #2B2D2F;
+  --text-muted: #6C757D;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-charcoal);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, .brand-font {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.navbar-pastel {
+  background-color: rgba(251, 249, 245, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-sage);
+}
+
+.btn-sage {
+  background-color: var(--sage-primary);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 50px;
+  padding: 0.55rem 1.4rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-sage:hover {
+  background-color: var(--sage-dark);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.btn-outline-sage {
+  background-color: transparent;
+  color: var(--sage-dark);
+  border: 1.5px solid var(--sage-primary);
+  border-radius: 50px;
+  padding: 0.5rem 1.3rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-sage:hover {
+  background-color: var(--sage-soft);
+  color: var(--sage-dark);
+}
+
+.pastel-card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-sage);
+  border-radius: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pastel-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(124, 154, 130, 0.12);
+}
+
+.badge-sage {
+  background-color: var(--sage-soft);
+  color: var(--sage-dark);
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+}
+
+.badge-blush {
+  background-color: var(--blush-soft);
+  color: #A85A60;
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+}
+
+.slot-pill {
+  border: 1.5px solid var(--border-sage);
+  background-color: var(--surface-white);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.slot-pill:hover {
+  border-color: var(--sage-primary);
+  background-color: var(--sage-soft);
+}
+
+.slot-pill.active {
+  border-color: var(--sage-dark);
+  background-color: var(--sage-soft);
+  box-shadow: 0 4px 12px rgba(124, 154, 130, 0.15);
+}
+
+.stepper-sidebar {
+  background-color: var(--sage-soft);
+  border-radius: 20px;
+  border: 1px solid var(--border-sage);
+}
+
+.admin-tab-btn {
+  border: 1px solid var(--border-sage);
+  background: var(--surface-white);
+  color: var(--text-charcoal);
+  border-radius: 12px;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.admin-tab-btn.active {
+  background: var(--sage-primary);
+  color: #FFFFFF;
+  border-color: var(--sage-primary);
+}
+
+.footer-link-btn {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: left;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link-btn:hover {
+  color: var(--sage-dark);
+  transform: translateX(3px);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.35s ease-out;
+}

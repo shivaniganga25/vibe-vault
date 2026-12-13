@@ -1,4 +1,3 @@
-
 # Vibe Vault — Private Party Theater Booking Application
 
 ## 1. Project Information
@@ -114,59 +113,74 @@ vibe-vault/
 ├── package-lock.json# Exact dependency lockfile for reproducible installs
 └── README.md        # Project documentation
 ```
-9. System Requirements
-Hardware Requirements
-For Development: Dual-core or better processor, at least 4 GB RAM (8 GB+ recommended for smooth VS Code + browser + dev server usage), and ~500 MB free disk space for dependencies.
-For End Users: Any modern desktop, laptop, tablet, or smartphone capable of running a current web browser.
-Software Requirements
-Operating System: Windows 10/11, macOS, or Linux.
-Runtime & Package Manager: Node.js (LTS recommended) with npm.
-Version Control & Editor: Git and Visual Studio Code (recommended).
-Web Browser: Up-to-date Chrome, Edge, Firefox, or Safari.
 
-10. How to Download and Run the Project on Your PC
-Step 1: Install Node.js
-Download and install the LTS version of Node.js from nodejs.org, which also installs npm. Verify in a terminal with node -v and npm -v.
-Step 2: Download or Clone the Project
-Clone via Git (git clone https://github.com/shivaniganga25/vibe-vault.git) or download the repository ZIP from GitHub and extract it.
-Step 3: Open the Project Folder
-Open the vibe-vault folder in VS Code (File -> Open Folder...) or navigate to it in your terminal (cd vibe-vault).
-Step 4: Install Dependencies
-Run npm install in the project root so npm installs all packages listed in package.json and package-lock.json.
-Step 5: Run the Application Locally
-Run npm start to launch the development server and open the app in your browser (typically at http://localhost:3000).
+## 9. System Requirements
 
-11. Important VS Code Commands
-Open Integrated Terminal: Ctrl + ``  (backtick) on Windows/Linux or Cmd + ``  on macOS (or via Terminal -> New Terminal).
-Start Dev Server: npm start
-Create Production Build: npm run build
-Check Git Status: git status
-Stage Changes: git add . (or git add README.md)
-Commit Changes: git commit -m "Your message"
-Push to GitHub: git push origin main
+### Hardware Requirements
+- **For Development:** Dual-core or better processor, at least 4 GB RAM (8 GB+ recommended for smooth VS Code + browser + dev server usage), and ~500 MB free disk space for dependencies.
+- **For End Users:** Any modern desktop, laptop, tablet, or smartphone capable of running a current web browser.
 
-12. Production Build
-Running npm run build compiles and bundles the React application and assets into a production-ready build output.
-The production build minifies scripts and styles so the app loads quickly and reliably in live environments.
+### Software Requirements
+- **Operating System:** Windows 10/11, macOS, or Linux.
+- **Runtime & Package Manager:** Node.js (LTS recommended) with npm.
+- **Version Control & Editor:** Git and Visual Studio Code (recommended).
+- **Web Browser:** Up-to-date Chrome, Edge, Firefox, or Safari.
 
-13. GitHub and Vercel Deployment
-GitHub Upload
-The source code is stored in the shivaniganga25/vibe-vault repository on the main branch, keeping node_modules out of version control via .gitignore.
-Vercel Deployment
-The project is imported into Vercel as vibe-vault with Root Directory set to ./ and the Create React App preset, publishing to https://vibe-vault-azure.vercel.app.
-Whenever new commits are pushed to main on GitHub, Vercel automatically triggers a new build and updates the live production site.
+## 10. How to Download and Run the Project on Your PC
 
-14. Current Implementation and Future Scope
-Current Implementation
-Complete frontend experience with pastel UI, About Us, Suites & Packages, Decor Gallery, login-gated booking flow, 4-step booking & payment modal, customer bookings view, and admin control panel.
-Live deployment on Vercel with automatic redeploys from main.
-Future Scope
-Backend & Database Integration: Persist bookings, suites, pricing, and user accounts in a cloud database and REST/GraphQL API instead of client-side state alone.
-Real Authentication & Payment Gateway: Add full user accounts, password reset/OAuth sign-in, and real payment gateway processing with receipts.
-Live Slot Availability & Notifications: Sync real-time room slot locking across users and send automated email/SMS/WhatsApp booking confirmations.
+**Step 1: Install Node.js**
+Download and install the LTS version of Node.js from [nodejs.org](https://nodejs.org), which also installs npm. Verify in a terminal with `node -v` and `npm -v`.
 
-15. Conclusion
-Vibe Vault brings together a warm pastel aesthetic, intuitive suite and decor browsing, a guided 4-step reservation experience, login gating, and customer/admin views into a cohesive React web application. With the codebase versioned on GitHub (shivaniganga25/vibe-vault) and live on Vercel (https://vibe-vault-azure.vercel.app), the project is ready to showcase, test, and expand with future backend capabilities.
+**Step 2: Download or Clone the Project**
+Clone via Git (`git clone https://github.com/shivaniganga25/vibe-vault.git`) or download the repository ZIP from GitHub and extract it.
+
+**Step 3: Open the Project Folder**
+Open the `vibe-vault` folder in VS Code (File -> Open Folder...) or navigate to it in your terminal (`cd vibe-vault`).
+
+**Step 4: Install Dependencies**
+Run `npm install` in the project root so npm installs all packages listed in `package.json` and `package-lock.json`.
+
+**Step 5: Run the Application Locally**
+Run `npm start` to launch the development server and open the app in your browser (typically at `http://localhost:3000`).
+
+## 11. Important VS Code Commands
+
+- **Open Integrated Terminal:** `` Ctrl + ` `` (backtick) on Windows/Linux or `` Cmd + ` `` on macOS (or via Terminal -> New Terminal).
+- **Start Dev Server:** `npm start`
+- **Create Production Build:** `npm run build`
+- **Check Git Status:** `git status`
+- **Stage Changes:** `git add .` (or `git add README.md`)
+- **Commit Changes:** `git commit -m "Your message"`
+- **Push to GitHub:** `git push origin main`
+
+## 12. Production Build
+
+- Running `npm run build` compiles and bundles the React application and assets into a production-ready build output.
+- The production build minifies scripts and styles so the app loads quickly and reliably in live environments.
+
+## 13. GitHub and Vercel Deployment
+
+### GitHub Upload
+- The source code is stored in the `shivaniganga25/vibe-vault` repository on the `main` branch, keeping `node_modules` out of version control via `.gitignore`.
+
+### Vercel Deployment
+- The project is imported into Vercel as `vibe-vault` with Root Directory set to `./` and the Create React App preset, publishing to `https://vibe-vault-azure.vercel.app`.
+- Whenever new commits are pushed to `main` on GitHub, Vercel automatically triggers a new build and updates the live production site.
+
+## 14. Current Implementation and Future Scope
+
+### Current Implementation
+- Complete frontend experience with pastel UI, About Us, Suites & Packages, Decor Gallery, login-gated booking flow, 4-step booking & payment modal, customer bookings view, and admin control panel.
+- Live deployment on Vercel with automatic redeploys from `main`.
+
+### Future Scope
+- **Backend & Database Integration:** Persist bookings, suites, pricing, and user accounts in a cloud database and REST/GraphQL API instead of client-side state alone.
+- **Real Authentication & Payment Gateway:** Add full user accounts, password reset/OAuth sign-in, and real payment gateway processing with receipts.
+- **Live Slot Availability & Notifications:** Sync real-time room slot locking across users and send automated email/SMS/WhatsApp booking confirmations.
+
+## 15. Conclusion
+
+Vibe Vault brings together a warm pastel aesthetic, intuitive suite and decor browsing, a guided 4-step reservation experience, login gating, and customer/admin views into a cohesive React web application. With the codebase versioned on GitHub (`shivaniganga25/vibe-vault`) and live on Vercel (`https://vibe-vault-azure.vercel.app`), the project is ready to showcase, test, and expand with future backend capabilities.
 
 ## 16. Developer and License Information
 
@@ -190,10 +204,12 @@ Permission is required from the developer before redistributing or commercially 
 For project-related communication:
 
 Mutyam Shivani Ganga
-Email: shivaniganga25@gamil.com
+Email: shivaniganga25@gmail.com
 
-Vibe Vault – our place your celebrations
+---
 
-Developed with dedication by Tungana Rushi
+**Vibe Vault :– our place - your celebrations**
+
+Developed with dedication by Mutyam Shivani Ganga
 
 Guided by Urekha D Mam

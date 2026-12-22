@@ -60,15 +60,20 @@ const BookingWizard = ({ room, user, onCompleteBooking, onCancel }) => {
   const drinksCharge = extraDrinks * 99;
   const totalAmount = basePrice + extraHourCharge + themeCharge + cakeCharge + smokeCharge + drinksCharge;
 
-  const handleStep3Next = (e) => {
+    const handleStep3Next = (e) => {
     e.preventDefault();
     if (!phone.trim()) {
       setPhoneError("Phone number shouldn't be empty");
       return;
     }
+    if (phone.length !== 10) {
+      setPhoneError('Please enter a valid 10-digit phone number');
+      return;
+    }
     setPhoneError('');
     setStep(4);
   };
+
 
   const handleConfirm = () => {
     const newBooking = {
@@ -372,16 +377,19 @@ const BookingWizard = ({ room, user, onCompleteBooking, onCancel }) => {
                       required
                     />
                   </div>
-                  <div className="col-md-6">
+                                    <div className="col-md-6">
                     <label className="form-label fw-semibold small">WhatsApp Number *</label>
                     <input
                       type="tel"
+                      inputMode="numeric"
+                      maxLength={10}
                       className={`form-control rounded-3 ${phoneError ? 'is-invalid' : ''}`}
-                      placeholder="+91 98765 43210"
+                      placeholder="9876543210"
                       value={phone}
                       onChange={(e) => {
-                        setPhone(e.target.value);
-                        if (e.target.value.trim()) setPhoneError('');
+                        const digitsOnly = e.target.value.replace(/\D/g, '').slice(0, 10);
+                        setPhone(digitsOnly);
+                        if (digitsOnly.length === 10) setPhoneError('');
                       }}
                     />
                     {phoneError && (
